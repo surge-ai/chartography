@@ -1,0 +1,8 @@
+task_id: sample_task_2
+prompt: Using Mg-9 wt % Al alloy, at what temperature does Mg17Al12 precipitate? Round to the nearest
+  10 degrees.
+golden_answer: 350C (acceptable range 330C to 370C)
+chart_path: charts/sample_chart_2.jpg
+domain_combined: STEM - Chemistry
+source_type: Sourced online
+source_url: https://www.academia.edu/figures/49700958/figure-2-the-mg-al-binary-phase-diagram

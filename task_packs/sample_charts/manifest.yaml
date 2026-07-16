@@ -1,0 +1,6 @@
+name: sample_charts
+description: 'Public sample pack for local dry-run development: two dummy tasks in the
+  Hugging Face dataset format (not part of the released dataset).'
+tasks:
+- tasks/sample_task_1.yaml
+- tasks/sample_task_2.yaml

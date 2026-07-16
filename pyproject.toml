@@ -1,0 +1,25 @@
+[project]
+name = "chartography"
+version = "0.1.0"
+description = "Chartography: chart-reading benchmark as an Inspect AI task"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "inspect-ai>=0.3.244",
+    # Provider SDKs for models/judges.
+    "anthropic",
+    "google-genai",
+    "openai",
+    # Hugging Face dataset source.
+    "datasets",
+    "huggingface-hub",
+    # Local YAML task packs.
+    "pyyaml",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

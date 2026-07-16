@@ -1,0 +1,8 @@
+task_id: sample_task_1
+prompt: How long would it take an environment of 1100 degC / 0.03 K/m to deform 4 metres vertically. Answer
+  in years with 1 decimal place
+golden_answer: 77.5 (acceptable range 76.0 to 79.0)
+chart_path: charts/sample_chart_1.png
+domain_combined: STEM - General
+source_type: Worker-provided
+source_url: null
